@@ -5,10 +5,10 @@ Alinko 的 Python 工具库。每项功能通过自己的子模块提供，首�
 ## 安装
 
 ```sh
-python -m pip install "alinko-tools @ https://github.com/ceastld/alinko-tools/releases/download/v0.1.0/alinko_tools-0.1.0-py3-none-any.whl"
+python -m pip install alinko-tools
 ```
 
-上面的 `alinko-tools @ …` 是 Python 依赖声明，也可放入 `pyproject.toml` 的 `dependencies`。
+在项目中使用时，可将 `alinko-tools>=0.1.0` 加入 `pyproject.toml` 的 `dependencies`。发行文件也可从 GitHub 下载。[PyPI 项目](https://pypi.org/project/alinko-tools/) · [GitHub 发行版](https://github.com/ceastld/alinko-tools/releases)
 
 ## Zepp Life 步数
 
