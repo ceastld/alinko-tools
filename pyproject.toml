@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "alinko-tools"
+version = "0.1.0"
+description = "Python tools from Alinko, starting with a Zepp Life step client."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["httpx>=0.27,<1"]
+
+[project.urls]
+Repository = "https://github.com/ceastld/alinko-tools"
+Issues = "https://github.com/ceastld/alinko-tools/issues"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/alinko_tools"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/README.md", "/pyproject.toml"]
